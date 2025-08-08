@@ -1,8 +1,8 @@
-
-import sqlite3
+# app/db.py
+import os, sqlite3
 from contextlib import contextmanager
 
-DB_PATH = "data.db"
+DB_PATH = os.environ.get("DB_PATH", "/tmp/data.db")  # << change default to /tmp
 
 @contextmanager
 def get_conn():
