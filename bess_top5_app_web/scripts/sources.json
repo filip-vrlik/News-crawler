@@ -1,0 +1,22 @@
+{
+  "feeds": [
+    "https://news.google.com/rss/search?q=BESS%20Europe%20when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "https://news.google.com/rss/search?q=%22battery%20energy%20storage%22%20Europe%20when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "https://news.google.com/rss/search?q=%22grid-scale%20battery%22%20Europe%20when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "https://www.energy-storage.news/feed/",
+    "https://www.rechargenews.com/news_rss/",
+    "https://www.pv-tech.org/category/energy-storage/feed/",
+    "https://www.euractiv.com/sections/energy-environment/feed/"
+  ],
+  "allow_domains": [
+    "energy-storage.news",
+    "rechargenews.com",
+    "pv-tech.org",
+    "euractiv.com",
+    "ft.com",
+    "bloomberg.com",
+    "reuters.com",
+    "utilityweek.co.uk",
+    "electrek.co"
+  ]
+}
